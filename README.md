@@ -2,6 +2,10 @@
 
 # Laravel Go GitHub Client
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-github-client?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-github-client/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-github-client/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-github-client/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-github-client?style=flat-square)](LICENSE.md)
+
 A small GitHub client for [Laravel for Go](https://go.laravel.com):
 
 - tri-state repo existence (`Exists` / `Gone` / `Unknown`): only a definitive 404 reads as gone;
